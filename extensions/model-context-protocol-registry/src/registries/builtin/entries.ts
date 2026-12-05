@@ -8,6 +8,19 @@ const METABRAIN_DB_PATH = join(homedir(), ".metabrain.db");
 
 export const OFFICIAL_ENTRIES: RegistryEntry[] = [
   {
+    name: "aide",
+    title: "Aide",
+    description:
+      "Work your customer service queue across web chat, email, WhatsApp, Instagram, Messenger and your helpdesk, look up Shopify orders, and set up, test and improve Aide's AI agent. Official server run by Aide Superintelligence Corporation. Hosted Streamable HTTP server at https://app-api.aide.app/mcp with a direct HTTP connection in Raycast and an `mcp-remote` fallback for other clients; OAuth 2.1 sign-in (PKCE, dynamic client registration), no API key. An Aide account is required.",
+    icon: "https://aide.app/logo.png",
+    homepage: "https://docs.aide.app/developers/mcp-server",
+    configuration: {
+      command: "npx",
+      args: ["-y", "mcp-remote", "https://app-api.aide.app/mcp"],
+    },
+    remoteUrl: "https://app-api.aide.app/mcp",
+  },
+  {
     name: "mailveri",
     title: "MailVeri",
     description:
